@@ -1,0 +1,14 @@
+Requirements in this project:
+1. Install postgresql or my sql for DB
+2.Install custom tkinter as:
+	pip install customtkinter
+3. Install pillow for images handling
+	pip install pillow
+4.install matplotlib
+	pip install matplotlib
+5. We are using postgresql for this project so install the following packages
+	pip install psycopg2
+6. For caleneder show in ui 
+	pip install tkcalendar
+7. django installed
+pip install django
